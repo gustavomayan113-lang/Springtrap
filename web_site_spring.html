@@ -1,0 +1,1103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rubik+Glitch+Pop&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rubik+Glitch&family=Rubik+Glitch+Pop&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Mouse+Memoirs&family=Rubik+Glitch&family=Rubik+Glitch+Pop&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Nosifer&display=swap" rel="stylesheet">
+
+
+
+    <title>SpringTrap</title>
+    <style>
+        
+
+@media (max-width:600px){
+
+    .hero{
+        min-height:100vh;
+        padding:120px 20px 40px;
+        justify-content:center;
+        background-position:center;
+    }
+
+    .hero-box{
+
+        max-width:100%;
+        padding:25px;
+
+    }
+
+    .hero h1{
+        font-size:42px;
+        text-align:center;
+
+    }
+
+    .hero p{
+
+        font-size:18px;
+        text-align:center;
+
+    }
+
+    .btn{
+        display:block;
+        width:100%;
+        box-sizing:border-box;
+        text-align:center;
+        padding:18px;
+    }
+
+}
+
+
+
+/* ------------------------------------para pc */
+
+            body{
+                margin: 0;
+                padding: 0;
+                background:
+                radial-gradient(circle at center,
+                rgba(0,0,0,.15) 0%,
+                rgba(0,0,0,.75) 70%,
+                rgba(0,0,0,.95) 100%),
+                url("../img/sp_melhorada_2x.png");
+                background-size: cover;
+                background-position: center top;
+                background-attachment: fixed;
+                background-repeat: no-repeat;
+}    
+            .hero{
+                background-size: cover;
+                background-position: top left;
+                background-repeat: no-repeat;
+                font-family: 'Bebas Neue', sans-serif;
+                min-height: 75vh;
+                color: #fff;
+                display: flex;
+                align-items: center;
+                justify-content:flex-start;
+                padding: 0 70px;
+                
+            }
+
+        .hero-box{
+                display: flex;
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 5px;  
+                width: 25%;
+                padding: 40px;
+                border-radius: 25px;
+                background: rgba(0,0,0,.78);
+                border: 2px solid #88A24A;
+                box-shadow:
+                0 0 12px rgba(183,255,58,.5),
+                0 0 35px rgba(183,255,58,.2),
+                inset 0 0 20px rgba(255,255,255,.03);
+            }
+
+
+        
+        .hero h1 span{
+            color:#76b110;
+            text-shadow:0 0 10px rgba(183, 255, 58, 0.432);
+}
+        
+
+        .hero h1{
+            font-size: 76px;
+            line-height: 0.95;
+            letter-spacing: 1px;
+            margin: 0;
+        }
+
+        .hero p{
+            font-family: 'Oswald', sans-serif;
+            font-size: 20px;
+            line-height: 1.7;
+            margin: 0;
+        }
+
+        .txt-verde{
+            color: #88A24A;
+            
+        }
+
+        .btn{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: fit-content;
+            padding:15px 35px;
+            background:#000000;
+            color:#b7ff7a;
+            text-decoration:none;
+            border-radius:25px;
+            transition:.3s;
+            border: 1px solid #88A24A;
+            
+}
+
+        .btn:hover{
+            background:#081307c9;
+            transform:translateY(-3px);
+    }
+
+        .navbar{
+            position: fixed;
+            top:0;
+            left:0;
+            width:100%;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:0 40px;
+            background:#000;
+            border-bottom:1px solid #88A24A;
+            box-sizing:border-box;
+            /* box-shadow: 2px 2px 2px #dbff86; */
+    }
+
+        nav{
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+
+            
+
+            width: 100%;
+        }
+
+        nav a{
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: #fff;
+            text-decoration: none;
+            font-family: "Oswald", sans-serif;
+            font-size: 18px;
+            transition: .3s;
+        }
+
+        nav a:hover{
+            color: #88A24A;
+        }
+
+        .logo{
+            display: flex;
+            align-items: center;
+            flex-shrink: 0;
+            margin: 0;
+            font-family: "Bebas Neue", sans-serif;
+            letter-spacing: 3px;
+            font-size: 20px;
+            background-clip: text;
+            background: linear-gradient(to right,#b7ff7a,#2d4100);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            
+            
+    }
+        .icones{
+            width: 40px;
+            padding: 0;
+        }
+
+        
+        .conteudo-principal{
+            font-family: "Bebas Neue", sans-serif;
+            display: flex;
+            align-items: stretch;
+            gap: 30px;
+            width: 100%;
+            max-width: 100%;
+            margin: 0 auto;
+    
+}
+            
+    
+        .timeline{
+            flex:1;
+            display:flex;
+            flex-direction:column;
+    }
+      
+
+        .timeline a{
+            text-decoration: none;
+            transition: 0.3s ease;
+
+        }
+
+
+        .timeline h1{
+            margin: 0;
+            color: #b7ff7a;
+            font-size: 30px;
+            font-family: "Bebas Neue", sans-serif;
+            transition: transform color;
+    
+        }
+
+        .timeline a:hover h1{
+            color: #ffffff;
+            
+    }
+
+        .timeline small{
+            display: block;
+            text-align: center;
+            margin-bottom: 60px;
+            color: #bdbdbd;
+        }
+
+        .linha-tempo{
+                display: flex;
+                justify-content: space-between;
+                position: relative;
+                margin-top: 40px;
+            }
+
+        .linha-tempo::before{
+                content: "";
+                position: absolute;
+
+                left: 5%;
+                right: 5%;
+                top: 50px;
+
+                height: 3px;
+                background: #88A24A;
+
+                z-index: 0;
+        }
+          .evento{
+                flex: 1;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                position: relative;
+                z-index: 1;
+}
+        .evento img{
+            width: 50px;
+            margin:0;
+            transform:none;
+        }
+
+        .ano{
+            height:45px;
+            display:flex;
+            align-items:flex-end;
+            justify-content:center;
+
+            font-size:18px;
+            color:#88A24A;
+            text-align:center;
+            line-height:1.1;
+}
+
+        .ponto{
+            width:12px;
+            height:12px;
+
+            margin-bottom:18px;
+
+            background:#c4ff47;
+            border-radius:50%;
+}
+        .evento p{
+            margin:0;
+            font-size: 18px;
+            color: #88A24A;
+            font-family:"Bebas Neue"; 
+        }
+
+
+        .titulo-linha-tm{
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            gap: 15px;
+            font-style: oblique;
+}
+
+        #relogioLt{
+            width: 50px;
+            height: 50px;
+        }
+
+        .titulo-linha-tm h1{
+            margin: 0;
+        }
+
+    .personagem{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .personagens{
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        
+    }
+
+    .personagens h1{
+        color: #b7ff7a;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        font-size: 30px;
+        font-style: oblique;   
+    }
+
+    .txt-card{
+        color: #88A24A;
+        font-size: 22px;
+        letter-spacing: 1px;
+        text-align: center;
+        text-shadow: 0px 0px 15px #88A24A;
+}
+
+    #txt-freddy{
+        margin-top: -3px;
+        color: #8B5A2B;
+        text-shadow: 0px 0px 15px #8B5A2B;
+    }
+
+    #txt-bonnie{
+        color: #4B3FAE;
+        text-shadow: 0px 0px 15px #4B3FAE;
+    }
+
+    #txt-chica{
+        color: #E4C13B;
+        text-shadow: 0px 0px 15px #E4C13B;
+
+    }
+
+    #txt-fox{
+        color: #B63A2E;
+        text-shadow: 0px 0px 15px #B63A2E;
+    }
+       
+        
+    .lista-cards{
+        display: flex;
+        justify-content:space-evenly;
+        gap: 10px;
+        width: 100%;
+        padding: 10px ;
+    }
+
+    .card{
+        width: 75%;
+        background: #1b1b1b;
+        border-radius: 20px;
+        border: 2px solid #ffffff;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        overflow: hidden;
+        transition: .3s;
+}
+
+    #bordfreddy.card{
+         border: 2px solid #8B5A2B;
+
+    }
+
+    #bordbonnie.card{
+         border: 2px solid #4B3FAE;
+
+    }
+
+    #bordspring.card{
+         border: 2px solid #88A24A;
+
+    }
+    #bordchica.card{
+         border: 2px solid #E4C13B;
+
+    }
+
+    #bordfox.card{
+         border: 2px solid #B63A2E;
+
+    }
+
+
+
+    #bordfreddy.card:hover{
+        
+        transform: translateY(-10px);
+        box-shadow: 0 0 40px #8B5A2B;
+    }
+
+    #bordbonnie.card:hover{
+        transform: translateY(-10px);
+        box-shadow: 0 0 40px #4B3FAE;
+    }
+
+    #bordspring.card:hover{
+        transform: translateY(-10px);
+        box-shadow: 0 0 40px #6A8B3C;
+    }
+
+    #bordchica.card:hover{
+        transform: translateY(-10px);
+        box-shadow: 0 0 40px #E4C13B;
+    }
+
+    #bordfox.card:hover{
+        transform: translateY(-10px);
+        box-shadow: 0 0 40px #B63A2E;
+    }
+
+    .cards-image{
+        width: 100%;
+        height: 100%;
+        display: block;
+}
+        
+    .personagens a{
+        text-decoration: none;
+        transition: 0.3s ease;
+    }
+
+    .personagens a :hover{
+        color: white;
+    }
+    
+
+    .personagens,
+    .timeline{
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        padding: 15px;
+        border: 1px solid #88A24A;
+        border-radius: 18px;
+        background: #000000;
+        height: 340px;
+        
+    }
+
+    .timeline{
+        flex: 0.80;
+    }
+
+
+    .titulo-personagens{
+        display: flex;
+        align-items: center; 
+        gap: 15px;
+
+    #imageDoPersonagem{
+        width: 50px;
+        height: 50px;
+}
+    }
+
+    .titulo-personagens h1{
+        margin: 0;
+}
+
+
+    #fraseEfeitoTp{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        font-size: 33px;
+        font-family: "";
+        color: #8E1C1C;
+        text-shadow: 0 0 12px rgba(180,0,0,.5);
+        font-family: "Bebas Neue", sans-serif;
+    }
+
+
+    .conteudoSecundario{
+        color: #b7ff7a;
+        display: flex;
+        justify-content: space-evenly;
+        align-items: flex-end;
+        margin: 1px 0;
+        background-color: #000;
+        font-family:"Bebas Neue", sans-serif; 
+        width: 100%;  
+        
+    }
+
+    .conteudoSecundario small{
+        color: #ffffff;
+        font-size: 16px;
+        font-family: 'Oswald', sans-serif;
+        
+        
+    }
+
+    .conteudoSecundario h2{
+        margin: 0;
+
+    }
+    .sobreHistoria{
+        /* kaka */
+        padding: 5px 15px;
+        border: 2px solid #88A24A;
+        border-radius: 25px;
+        
+    }
+
+    .homemDeRoxo{
+        /* kaka */
+        padding: 5px 15px;
+        border: 2px solid #88A24A;
+        border-radius: 25px;
+    }
+
+    .galeria{
+        /* kaka */
+        padding: 5px 15px;
+        border: 2px solid #88A24A;
+        border-radius: 25px;
+    }
+
+
+    .btnSecun{
+        color: #b7ff7a;
+        font-weight: bold;
+        background: #000;
+        padding: 10px 10px;
+        border: 1px solid #88A24A;
+        border-radius: 25px;
+        transition: 0.3s ease;
+    }
+
+    .btnSecun:hover{
+        background:#081307c9;
+        transform:translateY(-2px);
+        cursor: pointer;
+    }
+
+    .imageSecundario{
+        width: 420px;
+        height: 180px;
+        border-radius: 16px;
+        object-fit: cover;
+      
+}
+        
+    .containerImagem{
+        display: flex;
+        justify-content: flex-end;
+        margin: 0 0;
+        
+        
+    }
+
+
+    .creditos{
+        background: #000;
+        margin: 0;
+        display: flex;
+        justify-content:left;
+        align-items: flex-start;
+        gap: 160px;
+        border-top: 1px solid #88A24A;
+
+    }
+
+    .creditos p{
+        color: #1b1b1b;
+    }
+
+
+    .topofooter{
+        display: flex;
+        align-items: center;
+        
+    }
+
+    .imagfooter{
+        width: 80px;
+    }
+
+    .fontfooter{
+        color:#76b110;
+        text-shadow:0 0 10px rgba(183, 255, 58, 0.432);
+        font-family: 'Nosifer', cursive;
+
+    }
+
+    .linksfooter a{
+        display: flex;
+        color: #bdbdbd;
+        text-decoration: none;
+        font-size: 13px;
+        margin: 1px 5px;
+        font-family: 'Oswald', sans-serif;
+    }
+
+
+    .linksfooter h5{
+        color: #76b110;
+        margin: 5px 0;
+        font-size: 20px;
+        font-family: "Bebas Neue";
+    }
+
+    .redeslinks{
+        gap: 30px;
+        margin: 5px 0;
+    }
+
+
+    .redeslinks h5{
+        color: #76b110;
+        margin: 0 0;
+        font-size: 20px;
+        font-family: "Bebas Neue";
+
+    }
+
+    .redesimg{
+        width: 60px;
+    }
+
+    footer a {
+        text-decoration: none;
+    }
+
+    .redeicons{
+        display: flex;
+        gap: 0; 
+}
+
+    .redeicons a{
+        margin: 0;
+       
+}
+
+    .somPagina{
+        display: flex;
+        align-items: center;
+        
+}
+
+    #bit{ 
+        width: 200px;
+    }
+
+.somambiente{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+}
+
+
+.somambiente span{
+    color: #76b110;
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 20px;
+    letter-spacing: 1px;
+    
+}
+
+/* Esconde o checkbox original */
+.switch input{
+    display: none;
+}
+
+/* Fundo do botão */
+.switch{
+    position: relative;
+    display: inline-block;
+    width: 56px;
+    height: 30px;
+
+}
+
+.slider{
+    position: absolute;
+    cursor: pointer;
+    inset: 0;
+    background: #2a2a2a;
+    border: 2px solid #76b110;
+    border-radius: 50px;
+    transition: .3s;
+}
+
+/* Bolinha */
+
+.slider::before{
+    content: "";
+    position: absolute;
+    width: 22px;
+    height: 22px;
+    left: 2px;
+    top: 2px;
+    background: white;
+    border-radius: 50%;
+    transition: .3s;
+}
+
+/* Ligado */
+
+.switch input:checked + .slider{
+    background: #76b110;
+}
+
+.switch input:checked + .slider::before{
+    transform: translateX(26px);
+}
+
+#linha-vertical{
+    height: 110px;
+    border-left: 2px solid #2a2a2a75;
+}
+
+
+.animatronicos{
+    width: 200px;
+    
+}
+
+    </style>
+
+</head>
+<body>
+
+   <header class="navbar">
+
+
+    <div class="logo">
+        <h4>ELE SEMPRE VOLTA</h4>
+    </div>
+    <nav>
+
+        <a href="#inicio">
+
+            <img class="icones" id="casa" src="../img/icone_casa.png" alt="">
+            Início
+        </a>
+
+        <a href="#personagens">
+
+            <img class="icones" src="../img/icone_freddy.png" alt="">
+            Personagens
+        </a>
+
+        <a href="#jogos">
+
+            <img class="icones" id="jogo" src="../img/icone_urso.png" alt="">
+            Jogos
+        </a>
+
+        <a href="#linhadotempo">
+
+            <img class="icones" id="relo" src="../img/icone_relogio.png" alt="">
+            Linha Do Tempo
+        </a>
+
+    </nav>
+
+   </header>
+
+   <main>
+        <section class="hero" id="hero">
+            <div class="hero-box">
+                <h1 class="titulo">
+                    THE STORY OF <br>
+                    <span class="txt-verde">
+                    FIVE NIGHTS <br>   
+                    AT FREDDY'S</span>
+                </h1>
+                <p>
+                    Descubra a história completa de William Afton, dos animatrônicos
+                    possuídos e dos mistérios que transformaram Five Nights at Freddy's
+                    em uma das maiores franquias de terror.
+                </p>
+
+                <a href="#timeline" class="btn">
+                Explorar a História
+                </a>
+            </div>
+       
+        </section>
+
+    <div class="conteudo-principal">    
+
+        <section class="timeline">
+
+            <div class="titulo-linha-tm">
+
+                <img id="relogioLt" src="../img/icone_relogio.png" alt="">
+                <a href=""><h1>LINHA DO TEMPO</h1></a>
+                
+            </div>
+
+
+            <div class="linha-tempo">
+
+                
+
+                <div class="evento">
+                    <span class="ano">1993</span>
+                    <div class="ponto"></div>
+                    <img class="jogos" src="../img/jogo1.png" alt="">
+                    <p>FNAF 1</p>
+                </div>
+
+                <div class="evento">
+                    <span class="ano">1987</span>
+                    <div class="ponto"></div>
+                    <img class="jogos" src="../img/jogo2.png" alt="">
+                    <p>FNAF 2</p>
+                </div>
+
+                <div class="evento">
+                    <span class="ano">2023</span>
+                    <div class="ponto"></div>
+                    <img id="jogo3" class="jogos" src="../img/jogo3.png" alt="">
+                    <p>FNAF 3</p>
+                </div>
+
+                <div class="evento">
+                    <span class="ano">1983</span>
+                    <div class="ponto"></div>
+                    <img class="jogos" src="../img/jogo4.png" alt="">
+                    <p>FNAF 4</p>
+                </div>
+
+                <div class="evento">
+                    <span class="ano">entre 1993 e 2023</span>
+                    <div class="ponto"></div>
+                    <img class="jogos" src="../img/jogosl.png" alt="">
+                    <p>FNAF SL</p>
+                </div>
+
+                <div class="evento">
+                    <span class="ano">2023</span>
+                    <div class="ponto"></div>
+                    <img class="jogos" src="../img/jogo6.png" alt="">
+                    <p>FNAF 6</p>
+                </div>
+
+
+            </div>
+
+            <div id="fraseEfeitoTp">
+                <h3>A HISTÓRIA SE REPETE OUTRA VEZ</h3>
+            </div>
+
+        </section>
+
+
+        <section class="personagens">
+
+            <div class="titulo-personagens">
+                <img id="imageDoPersonagem" src="../img/icone_freddy.png" alt="">
+                <a href="#"><h1>PERSONAGENS</h1></a>
+            </div>
+
+                <div class="lista-cards">
+
+                   
+
+    <div class="personagem">
+        <div id="bordspring" class="card">
+            <img class="cards-image" src="../img/card-springtrap.png" alt="">
+        </div>
+        <div class="txt-card">SpringTrap</div>
+    </div>
+
+    <div class="personagem">
+        <div id="bordfreddy" class="card">
+            <img class="cards-image" src="../img/card-freddy.png" alt="">
+        </div>
+        <div id="txt-freddy" class="txt-card">Freddy</div>
+    </div>
+
+    <div class="personagem">
+        <div id="bordbonnie" class="card">
+            <img class="cards-image" src="../img/card-bonnie.png" alt="">
+        </div>
+        <div id="txt-bonnie" class="txt-card">Bonnie</div>
+    </div>
+
+    <div class="personagem">
+        <div id="bordchica" class="card">
+            <img class="cards-image" src="../img/card-chica.png" alt="">
+        </div>
+        <div id="txt-chica" class="txt-card">Chica</div>
+    </div>
+
+    <div class="personagem">
+        <div id="bordfox" class="card">
+            <img class="cards-image" src="../img/card-fox.png" alt="">
+        </div>
+        <div id="txt-fox" class="txt-card">Fox</div>
+    </div>
+
+</div>
+
+
+
+        </section>
+
+    </div>
+
+
+        <section class="conteudoSecundario">
+
+            <div class="sobreHistoria">
+                <div class="txtContSecun">
+                    <h2>SOBRE A HISTORIA</h2>
+                    <small>Conheça a sombria história de Five Nights at Freddy's.</small>
+                </div>
+                <div class="containerImagem">
+                    <img class="imageSecundario" src="../img/sobreahistoria.jpeg" alt="">
+                </div>
+
+                <div>
+                    <button class="btnSecun">LER AGORA &nbsp&nbsp&nbsp ></button>
+                </div>
+
+            </div>
+
+            <div class="homemDeRoxo">
+                <div class="txtContSecun">
+                    <h2>O HOMEM DE ROXO</h2>
+                    <small>Descubra quem foi o responsável pelos assassinatos.</small>
+                </div>
+
+                <div class="containerImagem">
+                    <img class="imageSecundario" src="../img/homemroxo.jpeg" alt="">
+                </div>
+
+                <div>
+                    <button class="btnSecun">ORIGEM DO MAL &nbsp&nbsp&nbsp ></button>
+                </div>
+
+            </div>
+
+            <div class="galeria">
+                <div class="txtContSecun">
+                    <h2>GALERIA</h2>
+                    <small>Explore os animatronics mais assustadores da série.</small>
+                </div>
+
+                <div class="containerImagem">
+                    <img class="imageSecundario" src="../img/fotosfnaf.jpeg" alt="">
+                </div>
+
+                <div>
+                    <button class="btnSecun">VER GALERIA &nbsp&nbsp&nbsp ></button>
+                </div>
+
+            </div>
+
+
+
+        </section>
+
+
+       <footer class="creditos">
+
+            <div class="logoFooter">
+
+                <div class="topofooter">
+                    <img class="imagfooter" src="../img/logoFooter.png" alt="">
+                    <h3 class="fontfooter" >ele sempre volta</h3>
+                </div>
+
+                <p>&copy; 2026 Rabbit Code. Todos os direitos reservados.</p>
+
+            </div>
+
+            <div class="linksfooter">
+
+                <h5>Links Rapidos</h5>
+
+                <a href="">Sobre a História</a>
+                <a href="">Linha Do Tempo</a>
+                <a href="">Personagens</a>
+                <a href="">Homem de roxo</a>
+                <a href="">Galeria</a>
+            </div>
+
+            <div class="redeslinks">
+
+                <h5>Redes Sociais</h5>
+
+
+                <div class="redeicons">
+                    <a href="https://www.instagram.com/rabbit_code_/" target="_blank" rel="noopener noreferrer">
+                        <img class="redesimg" src="../img/instafooter.png" alt="Instagram">
+                    </a>
+
+                    <a href="https://github.com/gustavomayan113-lang" target="_blank" rel="noopener noreferrer">
+                        <img class="redesimg" src="../img/gitfooter.png" alt="Instagram">
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="somPagina">
+
+                <div id="linha-vertical"></div>
+
+                <img id="bit" src="../img/bit.png" alt="">
+
+                <div class="somambiente">
+
+                    <span>Som Ambiente</span>
+
+                    <label class="switch">
+                        <input type="checkbox" id="som">
+                        <span class="slider"></span>
+                    </label>
+
+                </div>
+
+            </div>
+
+            <div>
+                <img class="animatronicos" src="../img/animatronicos.png" alt="">
+            </div>
+
+       </footer>
+
+   </main>
+
+
+   <audio id="audioAmbiente" loop>
+        <source src="../audio/audio.spring.mp3" type="audio/mpeg">
+    </audio>
+   <script src="../js/spring.js"></script>
+</body>
+</html>
